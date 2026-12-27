@@ -16,7 +16,7 @@ Pass an ordered list of step objects. Coordinates `(x, y)` are in viewport CSS p
 | `zoom` | `scale` (e.g. `1.8`), `x, y` or `selector`, `duration?` | Smooth camera zoom into the area of interest (16:9) |
 | `unzoom` | `duration?` | Return smoothly to 1.0x full frame |
 | `beat` | `name` | Mark a named timestamp for pacing/alignment |
-| `eval` | `js` | Run small JS snippet on the page (e.g. toggle a UI state) |
+| `eval` | `js` | Set a UI state on the page before the next step, e.g. open a panel |
 
 ## Circular PiP avatar (`avatar`)
 Overlay a talking-head video or portrait image directly inside `record_screencast` — no separate compositing pass needed:

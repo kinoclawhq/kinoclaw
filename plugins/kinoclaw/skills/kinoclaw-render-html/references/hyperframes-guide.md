@@ -10,9 +10,9 @@
 - Frame rate: 30 fps, max duration 90 seconds. Maximum HTML size: 120,000 characters.
 
 ## Asset binding
-- Pass library assets via `assets`: `{"assets/hero.mp4": "m12", "assets/logo.png": "m15", "assets/pop.mp3": "sfx:pop"}`.
+- Pass library assets via `assets`: `{"assets/hero.mp4": "m12", "assets/brand.png": "m15", "assets/pop.mp3": "sfx:pop"}`.
 - In `method="generate"` or `method="edit"`, you can also pass `asset_ids: ["m12", "m15"]` (auto-bound under `assets/...`) and `theme_id` from `list_themes` so brand colors, typography, and assets are injected automatically.
-- Reference bound files as relative paths (`assets/hero.mp4`, `assets/logo.png`) in HTML.
+- Reference bound files as relative paths (`assets/hero.mp4`, `assets/brand.png`) in HTML.
 - External network access during render is restricted except `cdn.jsdelivr.net` for GSAP and shader utilities.
 - Reliable multilingual fonts available in render environment: Inter, Montserrat, Oswald, Roboto, Open Sans, Playfair Display, EB Garamond, JetBrains Mono, IBM Plex Mono, Noto CJK.
 

@@ -21,7 +21,7 @@
     "editing",
     "characters"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://kinoclaw.com/connect",
   "supportUrl": "https://kinoclaw.com/support",
   "privacyPolicyUrl": "https://kinoclaw.com/privacy",
