@@ -1,0 +1,47 @@
+{
+  "name": "kinoclaw",
+  "version": "1.4.0",
+  "description": "Video studio for your assistant: films with consistent characters, ads, voiceover, music, captions, image and HTML motion tools.",
+  "author": {
+    "name": "KinoClaw",
+    "email": "support@kinoclaw.com",
+    "url": "https://kinoclaw.com"
+  },
+  "homepage": "https://kinoclaw.com",
+  "repository": "https://github.com/kinoclawhq/kinoclaw",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "image",
+    "voiceover",
+    "music",
+    "motion graphics",
+    "ads",
+    "editing",
+    "characters"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "KinoClaw",
+    "shortDescription": "Video studio in your chat",
+    "longDescription": "KinoClaw is a video studio for your assistant. Describe the video and get the finished file back: generated shots, a consistent character, voiceover, music, captions and the final cut. It also makes product photos, ads, songs, sound effects and motion graphics.\n\n- Films with a recurring character: one reference sheet and one voice keep the same person in every shot\n- 25 video models and more than 20 image models in one account, with first and last frame control and lip-synced dialogue\n- Plans before it generates: a shot list you approve first, then a draft pass before the final take\n- Checks its own work: it watches the cut and listens to the audio before showing you the result\n- Editing in the chat: trim, reframe, merge, captions, logo overlays, background removal, upscaling, frame interpolation, voice isolation\n- HTML motion graphics and exact-pixel layouts with ready motion blocks\n- Layered design: split an image into editable transparent layers, lay it out again, animate it, or export SVG\n- Voiceover with word timestamps, voice cloning with the speaker's consent, songs and sound effects\n- A Studio page in the chat: library, characters, voices, film projects and brand themes\n\nEvery result is saved to your library with a durable link. KinoClaw needs a KinoClaw account; you sign in when you connect it. Generations use the credit balance of that account, and a request that the balance does not cover is refused.",
+    "developerName": "KinoClaw",
+    "category": "Creativity",
+    "websiteURL": "https://kinoclaw.com",
+    "privacyPolicyURL": "https://kinoclaw.com/privacy",
+    "termsOfServiceURL": "https://kinoclaw.com/terms",
+    "defaultPrompt": [
+      "Make a 10-second vertical product ad from this photo",
+      "Create a character from my photo and plan a 60-second story",
+      "Add captions and background music to my clip"
+    ],
+    "brandColor": "#D9381E",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

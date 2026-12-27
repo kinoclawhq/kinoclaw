@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kinoclaw",
+  "version": "1.4.0",
+  "description": "Video studio for your assistant: films with consistent characters, ads, voiceover, music, captions, image and HTML motion tools.",
+  "author": {
+    "name": "KinoClaw",
+    "email": "support@kinoclaw.com",
+    "url": "https://kinoclaw.com"
+  },
+  "homepage": "https://kinoclaw.com",
+  "repository": "https://github.com/kinoclawhq/kinoclaw",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "image",
+    "voiceover",
+    "music",
+    "motion graphics",
+    "ads",
+    "editing",
+    "characters"
+  ]
+}

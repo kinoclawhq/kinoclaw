@@ -1,0 +1,16 @@
+{
+  "name": "kinoclaw",
+  "owner": {
+    "name": "KinoClaw",
+    "email": "support@kinoclaw.com"
+  },
+  "description": "KinoClaw plugins for Claude",
+  "plugins": [
+    {
+      "name": "kinoclaw",
+      "source": "./plugins/kinoclaw",
+      "description": "Video studio for your assistant: films with consistent characters, ads, voiceover, music, captions, image and HTML motion tools.",
+      "category": "creative"
+    }
+  ]
+}

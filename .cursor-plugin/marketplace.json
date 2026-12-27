@@ -1,0 +1,17 @@
+{
+  "name": "kinoclaw",
+  "owner": {
+    "name": "KinoClaw",
+    "email": "support@kinoclaw.com"
+  },
+  "metadata": {
+    "description": "KinoClaw plugins for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "kinoclaw",
+      "source": "plugins/kinoclaw",
+      "description": "Video studio for your assistant: films with consistent characters, ads, voiceover, music, captions, image and HTML motion tools."
+    }
+  ]
+}

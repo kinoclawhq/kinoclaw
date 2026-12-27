@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "kinoclaw": {
+      "type": "streamable-http",
+      "url": "https://kinoclaw.com/mcp"
+    }
+  }
+}
