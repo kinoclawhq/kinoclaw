@@ -53,7 +53,7 @@ They hold for every workflow: `get_workflow(name="kinoclaw", topic=...)`.
 | Generate or animate a video clip | `generate-video` |
 | Plan concepts, shot list, and timing | `plan-video` |
 | Multi-shot film, or a 60-120 s video with the user's character | `build-film` (+ topic `long-character-video`) |
-| Creator-style talking-head UGC ad | `create-ugc-ad` |
+| Creator-style UGC ad: presenter to camera, unboxing, product only | `create-ugc-ad` |
 | Multiple hook/visual ad variations | `ad-variations` |
 | Replace a person in footage, keep a character across shots | `swap-characters` |
 | Deterministic HTML/CSS PNG or HyperFrames motion video | `render-html` |

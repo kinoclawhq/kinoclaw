@@ -32,7 +32,7 @@ Confirm in one message: goal, platform and aspect ratio, total length, language,
 
 ## Stage 4 — narration first
 For narrated films record the voice before any video: `generate_speech(text, character_id | voice_id)`. The answer lists every phrase with its start and end: give each shot the seconds from the start of its first phrase to the start of the next shot's phrase, and move cuts into the pauses, never into a word. If a phrase is longer than its shot, shorten the line or split the shot instead of speeding the voice up. Save the track as the project's `audio_url`; its word timings stay with it, so captions of the finished film need no new recognition.
-For on-camera dialogue skip this stage: the video model speaks the line itself (see `generate-video`, talking shots).
+For on-camera dialogue there are two ways: the video model speaks the line itself, or each line is recorded here in the voice of its speaker and goes to `audio_urls` of its shot. The second keeps one voice through the film (see `generate-video`, a recording to follow).
 
 ## Stage 5 — pilot shot, then the batch
 1. Shoot one representative shot first (`generate_video` from its keyframe), resolve it with `check_job`, inspect it with `watch_video`. Show it. `show_board(mode="feedback")` with that one clip lets the user mark the spot and the moment to fix. Fix prompt, model or keyframe now, not after ten clips.

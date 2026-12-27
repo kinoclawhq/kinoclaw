@@ -48,9 +48,6 @@ Taken from the live catalog on 26 December 2026.
 ### Pictures
 | Model ID | References | Per call | Transparent background | Larger sizes |
 | --- | --- | --- | --- | --- |
-| `flux2_flex_1k` | 8 | 4 | no | `flux2_flex_2k` |
-| `flux2_pro_1k` | 8 | 4 | no | `flux2_pro_2k` |
-| `gpt` | 5 | 1 | no | no |
 | `k_flux_3_klein_1k` | 10 | 4 | no | `k_flux_3_klein_2k`, `k_flux_3_klein_4k` |
 | `k_gpt_image_2_5_flare_1k` | 16 | 4 | yes | `k_gpt_image_2_5_flare_2k`, `k_gpt_image_2_5_flare_4k` |
 | `k_gpt_image_2_5_sunburst_1k` | 16 | 4 | yes | `k_gpt_image_2_5_sunburst_2k`, `k_gpt_image_2_5_sunburst_4k` |
@@ -67,6 +64,4 @@ Taken from the live catalog on 26 December 2026.
 | `k_nano_banana_3_1k` | 14 | 4 | yes | `k_nano_banana_3_2k`, `k_nano_banana_3_4k` |
 | `k_seedream_5_5_1k` | 10 | 4 | yes | `k_seedream_5_5_2k` |
 | `nano-banana-3` | 14 | 1 | yes | 1K, 2K, 4K, 8K |
-| `nano_2_1k` | 8 | 4 | no | `nano_2_2k`, `nano_2_4k` |
-| `nano_pro_2k` | 8 | 4 | no | `nano_pro_4k` |
 <!--/limits-->

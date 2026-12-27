@@ -19,6 +19,7 @@ description: "Generate, animate, or extend AI video clips: choose the model from
 | Animate one approved still | First-frame support; pass `image_url` (+ `last_frame_url` for a controlled ending) |
 | Recurring character, model composes the shot | `max_refs` ≥ 2; pass `image_urls=["c..", ...]` |
 | Character talks on camera | Guide mentions lip-synced speech; `audio=true`; 8-second lines |
+| Character talks in a chosen or own voice | `audio_input`: the line from `generate_speech` goes to `audio_urls` |
 | Long single take | A model whose `durations` reach 20-30 s |
 | Storyboard or blocking test | `draft: true`, 480p, 4-5 s |
 | Change or continue a finished clip | `source_video` lists the operation; pass `video_urls` and `operation` (section 6) |
@@ -30,6 +31,7 @@ Without a `model` the server picks a default (a multi-reference model when refer
 ## 2. Prepare inputs
 - **Start frame:** `image_url` = a library ID (`m...`) or a link. The clip opens on exactly this picture. Make it with `generate_image` in the clip's aspect ratio.
 - **References:** `image_urls` = Character IDs (`c...`) and images (location plate, product, style). Order matters: identity first.
+- **A recording to follow:** `audio_urls` = a voice line or music, on models with `audio_input` in `list_models` (number of files, total seconds, the name to use in the prompt). The recording steers lips and rhythm; check the words with `watch_video(expected_speech=...)`. With `not_with_frames` the keyframe goes into `image_urls`, not `image_url`. To put sound on a finished clip use `add_audio_to_video`.
 - **One mode per call:** references or frame pins, never both. `last_frame_url` needs `image_url`.
 - A model that only animates a start frame refuses text-only calls: generate a keyframe first.
 

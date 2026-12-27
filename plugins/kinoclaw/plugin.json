@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kinoclaw",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Video studio for your assistant: films with consistent characters, ads, voiceover, music, captions, image and HTML motion tools.",
   "author": {
     "name": "KinoClaw",
